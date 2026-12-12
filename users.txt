@@ -1,0 +1,8 @@
+user
+msfadmin
+admin
+root
+bruno
+felipe
+carlos
+veronica
